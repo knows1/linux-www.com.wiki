@@ -1,1 +1,1 @@
-[linux-www.com](linux-www.com)
+[linux-www.com](https://www.linux-www.com/)
