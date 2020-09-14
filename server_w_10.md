@@ -242,26 +242,3 @@ cp wp-config-sample.php wp-config.php</code></pre>
 			</div>
 
 			
-				<div class="meta bottom section-inner">
-					<p class="tags"> #<a href="https://mkaz.blog/tag/linux/" rel="tag">linux</a> #<a href="https://mkaz.blog/tag/ubuntu/" rel="tag">ubuntu</a> #<a href="https://mkaz.blog/tag/vscode/" rel="tag">vscode</a> #<a href="https://mkaz.blog/tag/windows/" rel="tag">windows</a> </p>
-				</div> <!-- .meta -->
-
-				
-				<div class="post-pagination section-inner">
-
-					<div class="previous-post">
-													<a href="https://mkaz.blog/sports/nba-draft-positions/" rel="prev"><span>NBA Draft Positions</span></a>											</div>
-
-					<div class="next-post">
-													<a href="https://mkaz.blog/life/book-review-creativity-inc/" rel="next"><span>Book Review: Creativity, Inc.</span></a>											</div>
-
-				</div><!-- .post-pagination -->
-
-			
-		
-
-					<footer class="site-footer section-inner">
-				<p class="copyright">© 2020 <a href="https://mkaz.blog" class="site-name">mkaz.blog</a></p>
-			</footer>
-
-		</article>
