@@ -1,5 +1,4 @@
-
-				
+[https://mkaz.blog/wordpress/install-wordpress-on-windows-subsystem-for-linux/](https://mkaz.blog/wordpress/install-wordpress-on-windows-subsystem-for-linux/)				
 <p>With the latest Creative Update on Windows you can run a full Linux environment, without the need of a virtual machine or other container system. It’s Linux on Windows, and it is pretty nice.</p>
 
 
