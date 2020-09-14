@@ -1,15 +1,4 @@
-<article class="post-187 post type-post status-publish format-standard hentry category-wordpress tag-linux tag-ubuntu tag-vscode tag-windows">
-			
-			<header class="entry-header section-inner">
-				<h1 class="entry-title">Install WordPress on Windows Subsystem for Linux</h1>
-					<div class="meta">
-						<span class="posted-on">Updated: <a href="https://mkaz.blog/wordpress/install-wordpress-on-windows-subsystem-for-linux/" rel="bookmark"><time class="entry-date updated" datetime="2020-02-07T05:55:02-08:00">February 7, 2020</time></a></span>
-													<span>
-								In <a href="https://mkaz.blog/category/wordpress/" rel="category tag">WordPress</a>							</span>
-											</div>
-							</header>
 
-			<div class="entry-content section-inner">
 				
 <p>With the latest Creative Update on Windows you can run a full Linux environment, without the need of a virtual machine or other container system. It’s Linux on Windows, and it is pretty nice.</p>
 
