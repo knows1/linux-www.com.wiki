@@ -2,7 +2,7 @@
 
 ***
 
-# How can I import the configuration on a different site?
+# How can I import the configuration on a different site? [---->](https://drupal.stackexchange.com/questions/150481/how-can-i-import-the-configuration-on-a-different-site/217126)
 
 You can get the UUID with:
 
